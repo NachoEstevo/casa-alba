@@ -1,0 +1,17 @@
+# Raw downloaded source assets (~1.3 GB, reproducible via tools/fetch_assets.py)
+assets_raw/
+
+# Binary Blender project & backup files (reproducible via blender/assemble_villa.py)
+*.blend
+*.blend1
+
+# Node / Vite build artifacts
+app/node_modules/
+app/dist/
+*.local
+
+# Python caches & OS junk
+**/__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

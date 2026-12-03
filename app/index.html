@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Casa Alba</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="villa-canvas"></canvas>
+
+      <!-- Punto de mira durante Free-Look -->
+      <div id="aim-dot" class="aim-dot" aria-hidden="true"></div>
+
+      <!-- Loading veil -->
+      <div id="loading-veil" class="veil">
+        <div class="veil-inner">
+          <h1 class="veil-title">Casa Alba</h1>
+          <div class="veil-bar"><div id="loading-progress" class="veil-bar-fill"></div></div>
+          <div id="loading-status" class="veil-status" role="status"></div>
+        </div>
+      </div>
+
+      <!-- Menú de entrada: dos opciones -->
+      <aside id="entry-menu" class="entry-menu ui-interactive hidden" aria-label="Menú Casa Alba">
+        <div class="menu-scrim"></div>
+        <div class="menu-panel">
+          <h2 class="menu-title">Casa Alba</h2>
+          <div class="menu-actions">
+            <button id="btn-enter-villa" type="button" class="big-btn big-btn--primary">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
+              <span>Entrar</span>
+            </button>
+            <button id="btn-enter-dollhouse" type="button" class="big-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7.5l9 4.5 9-4.5Z"/><path d="M3 7.5v9L12 21l9-4.5v-9"/><path d="M12 12v9"/></svg>
+              <span>Ver desde arriba</span>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- HUD: menú y sonido -->
+      <button id="menu-reopen-btn" type="button" class="hud-btn hud-btn--left ui-interactive hidden" aria-label="Menú">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span class="hud-esc">Esc</span>
+      </button>
+      <button id="audio-toggle" type="button" class="hud-btn hud-btn--right ui-interactive hidden" aria-label="Sonido">
+        <svg class="icon-sound-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4Z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+        <svg class="icon-sound-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4Z"/><path d="m16 9.5 5 5M21 9.5l-5 5"/></svg>
+      </button>
+
+      <!-- Atajos visibles: también se pueden tocar -->
+      <div id="hud-keys" class="hud-keys ui-interactive hidden">
+        <button id="key-mood" type="button" class="key-pill" aria-label="Cambiar luz (T)">
+          <kbd>T</kbd>
+          <span class="key-moods"><span data-mood="morning">Día</span><span data-mood="golden">Atardecer</span><span data-mood="night">Noche</span></span>
+        </button>
+        <button id="key-pins" type="button" class="key-pill" aria-label="Mostrar u ocultar opciones (H)">
+          <kbd>H</kbd>
+          <span id="key-pins-label">Ocultar opciones</span>
+        </button>
+      </div>
+
+      <!-- Pista inicial: desaparece sola -->
+      <div id="micro-hints" class="hint-chip hidden" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="16" rx="5"/><path d="M12 6.5v3"/></svg>
+        <span>Clic en el piso para caminar</span>
+      </div>
+
+      <!-- Volver a caminar desde la vista aérea -->
+      <button id="btn-exit-dollhouse" type="button" class="big-btn big-btn--primary big-btn--float ui-interactive hidden">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
+        <span>Entrar</span>
+      </button>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,773 @@
+{
+  "house_bounds_xz": [
+    -10.0,
+    -8.5,
+    15.4,
+    1.0
+  ],
+  "pool_bounds_xz": [
+    -7.2,
+    3.8,
+    8.0,
+    7.4
+  ],
+  "pool_water_y": -0.09,
+  "pool_floor_y": -1.35,
+  "ceiling_y": 3.22,
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living Principal",
+      "subtitle": "Salón Panorámico · 56 m²",
+      "bounds_xz": [
+        0.2,
+        -4.4,
+        10.5,
+        1.0
+      ],
+      "camera_eye": [
+        2.05,
+        1.65,
+        -1.95
+      ],
+      "camera_look": [
+        6.55,
+        1.18,
+        -1.05
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Cocina & Isla",
+      "subtitle": "Monolito Escultórico · 32 m²",
+      "bounds_xz": [
+        -0.4,
+        -8.5,
+        5.6,
+        -4.4
+      ],
+      "camera_eye": [
+        0.9,
+        1.65,
+        -3.9
+      ],
+      "camera_look": [
+        2.8,
+        1.15,
+        -6.2
+      ]
+    },
+    {
+      "id": "dining",
+      "name": "Comedor",
+      "subtitle": "Galería & Varillado · 26 m²",
+      "bounds_xz": [
+        5.6,
+        -8.5,
+        10.5,
+        -4.4
+      ],
+      "camera_eye": [
+        5.4,
+        1.65,
+        -4.3
+      ],
+      "camera_look": [
+        8.4,
+        1.2,
+        -6.3
+      ]
+    },
+    {
+      "id": "hall",
+      "name": "Hall & Galería",
+      "subtitle": "Espejo Portal & Maqueta · 38 m²",
+      "bounds_xz": [
+        -4.4,
+        -8.5,
+        0.2,
+        1.0
+      ],
+      "camera_eye": [
+        0.2,
+        1.65,
+        -1.45
+      ],
+      "camera_look": [
+        -3.35,
+        1.24,
+        -4.15
+      ]
+    },
+    {
+      "id": "suite",
+      "name": "Master Suite",
+      "subtitle": "Vestidor & Acceso Deck · 28 m²",
+      "bounds_xz": [
+        -10.0,
+        -4.0,
+        -4.4,
+        1.0
+      ],
+      "camera_eye": [
+        -5.15,
+        1.65,
+        -1.4
+      ],
+      "camera_look": [
+        -8.45,
+        1.05,
+        -1.35
+      ]
+    },
+    {
+      "id": "bath",
+      "name": "Baño de Lujo",
+      "subtitle": "Spa Travertino · 25 m²",
+      "bounds_xz": [
+        -10.0,
+        -8.5,
+        -4.4,
+        -4.0
+      ],
+      "camera_eye": [
+        -4.68,
+        1.65,
+        -4.25
+      ],
+      "camera_look": [
+        -6.55,
+        1.04,
+        -6.95
+      ]
+    },
+    {
+      "id": "terrace",
+      "name": "Terraza & Piscina",
+      "subtitle": "Pérgola & Infinito Sur · 75 m²",
+      "bounds_xz": [
+        -10.4,
+        1.0,
+        10.8,
+        8.2
+      ],
+      "camera_eye": [
+        4.5,
+        1.65,
+        2.5
+      ],
+      "camera_look": [
+        0.0,
+        0.45,
+        5.6
+      ]
+    },
+    {
+      "id": "office",
+      "name": "Estudio & Oficina",
+      "subtitle": "Atelier Privado · 24 m²",
+      "bounds_xz": [
+        10.5,
+        -8.5,
+        15.4,
+        -2.8
+      ],
+      "camera_eye": [
+        10.95,
+        1.65,
+        -3.85
+      ],
+      "camera_look": [
+        13.45,
+        1.12,
+        -6.15
+      ]
+    }
+  ],
+  "walkable_rects_xz": [
+    [
+      -0.15,
+      -7.6,
+      9.75,
+      0.65
+    ],
+    [
+      -4.1,
+      -7.9,
+      0.15,
+      0.65
+    ],
+    [
+      -0.6,
+      -6.4,
+      0.4,
+      -0.45
+    ],
+    [
+      -4.65,
+      -2.35,
+      -4.05,
+      -1.25
+    ],
+    [
+      -9.45,
+      -3.25,
+      -4.6,
+      0.65
+    ],
+    [
+      -5.85,
+      -4.35,
+      -4.95,
+      -3.2
+    ],
+    [
+      -9.3,
+      -7.95,
+      -4.65,
+      -4.3
+    ],
+    [
+      2.7,
+      0.55,
+      7.2,
+      1.35
+    ],
+    [
+      -7.8,
+      0.55,
+      -5.5,
+      1.35
+    ],
+    [
+      -9.8,
+      1.25,
+      10.2,
+      3.55
+    ],
+    [
+      -9.95,
+      3.4,
+      -7.45,
+      7.6
+    ],
+    [
+      8.25,
+      3.4,
+      10.35,
+      7.6
+    ],
+    [
+      9.6,
+      -5.1,
+      11.05,
+      -3.7
+    ],
+    [
+      10.85,
+      -7.95,
+      14.35,
+      -3.25
+    ]
+  ],
+  "furniture_anchors": {
+    "living_sofa": {
+      "pos": [
+        4.95,
+        0.0,
+        -2.55
+      ],
+      "rot_y": 0.0
+    },
+    "living_coffee": {
+      "pos": [
+        4.95,
+        0.0,
+        -1.15
+      ],
+      "rot_y": 0.0
+    },
+    "living_chair": {
+      "pos": [
+        7.55,
+        0.0,
+        -1.35
+      ],
+      "rot_y": -2.1293
+    },
+    "dining_set": {
+      "pos": [
+        7.8,
+        0.0,
+        -6.2
+      ],
+      "rot_y": 0.0
+    },
+    "island_stools": {
+      "pos": [
+        2.6,
+        0.0,
+        -5.02
+      ],
+      "rot_y": 0.0
+    },
+    "pendant_dining": {
+      "pos": [
+        7.8,
+        3.22,
+        -6.2
+      ],
+      "rot_y": 0.0
+    },
+    "pendant_island": {
+      "pos": [
+        2.6,
+        3.22,
+        -5.65
+      ],
+      "rot_y": 0.0
+    },
+    "master_bed": {
+      "pos": [
+        -8.45,
+        0.0,
+        -1.4
+      ],
+      "rot_y": 1.5708
+    },
+    "bath_tub": {
+      "pos": [
+        -6.15,
+        0.0,
+        -7.2
+      ],
+      "rot_y": 0.0
+    },
+    "office_desk": {
+      "pos": [
+        12.9,
+        0.0,
+        -5.65
+      ],
+      "rot_y": 0.0
+    }
+  },
+  "portal_mirror": {
+    "center": [
+      -4.25,
+      1.48,
+      -5.8
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "up": [
+      0.0,
+      1.0,
+      -0.0
+    ],
+    "width": 2.4,
+    "height": 2.76
+  },
+  "style_totems": [
+    {
+      "id": "mediterraneo",
+      "label": "Mediterráneo",
+      "pos": [
+        -3.78,
+        0.0,
+        -4.18
+      ],
+      "height": 1.08
+    },
+    {
+      "id": "penthouse_noir",
+      "label": "Nocturno",
+      "pos": [
+        -3.78,
+        0.0,
+        -3.63
+      ],
+      "height": 1.14
+    },
+    {
+      "id": "japandi",
+      "label": "Japandi",
+      "pos": [
+        -3.78,
+        0.0,
+        -3.08
+      ],
+      "height": 1.08
+    }
+  ],
+  "wall_dimmer": {
+    "pos": [
+      -0.42,
+      1.32,
+      0.25
+    ],
+    "normal": [
+      -1.0,
+      0.0,
+      -0.0
+    ]
+  },
+  "scale_pedestal": {
+    "pos": [
+      -2.25,
+      0.0,
+      -2.25
+    ],
+    "top_y": 0.92,
+    "model_scale": 0.038
+  },
+  "curtains": [
+    {
+      "id": "curtain_living_left",
+      "x_open": 0.72,
+      "x_closed": 4.95,
+      "z": 0.82,
+      "y_top": 3.16,
+      "height": 3.12,
+      "width": 4.4
+    },
+    {
+      "id": "curtain_living_right",
+      "x_open": 9.32,
+      "x_closed": 5.05,
+      "z": 0.82,
+      "y_top": 3.16,
+      "height": 3.12,
+      "width": 4.4
+    },
+    {
+      "id": "curtain_suite",
+      "x_open": -8.98,
+      "x_closed": -6.95,
+      "z": 0.82,
+      "y_top": 3.16,
+      "height": 3.12,
+      "width": 3.8
+    }
+  ],
+  "fireplace": {
+    "pos": [
+      9.65,
+      0.56,
+      -1.65
+    ],
+    "width": 1.45
+  },
+  "feature_slats": {
+    "x": 10.16,
+    "z_start": -8.15,
+    "z_end": -5.45,
+    "y_bottom": 0.04,
+    "y_top": 3.18,
+    "count": 30,
+    "slat_width": 0.036,
+    "slat_depth": 0.068
+  },
+  "spatial_pins": [
+    {
+      "id": "floor_main",
+      "slot": "floor_main",
+      "label": "Piso Principal",
+      "pos": [
+        3.8,
+        0.25,
+        -0.4
+      ],
+      "room": "living"
+    },
+    {
+      "id": "wall_main",
+      "slot": "wall_main",
+      "label": "Muros & Estuco",
+      "pos": [
+        9.4,
+        1.75,
+        -3.2
+      ],
+      "room": "living"
+    },
+    {
+      "id": "living_sofa",
+      "slot": "living_sofa",
+      "label": "Sofá Living",
+      "pos": [
+        4.95,
+        1.05,
+        -2.55
+      ],
+      "room": "living"
+    },
+    {
+      "id": "living_coffee",
+      "slot": "living_coffee",
+      "label": "Mesa Ratona",
+      "pos": [
+        4.95,
+        0.62,
+        -1.15
+      ],
+      "room": "living"
+    },
+    {
+      "id": "living_chair",
+      "slot": "living_chair",
+      "label": "Poltrona",
+      "pos": [
+        7.55,
+        0.95,
+        -1.35
+      ],
+      "room": "living"
+    },
+    {
+      "id": "curtains",
+      "slot": "curtains",
+      "label": "Cortinas Motorizadas",
+      "pos": [
+        1.3,
+        1.65,
+        0.68
+      ],
+      "room": "living"
+    },
+    {
+      "id": "counter_island",
+      "slot": "counter_island",
+      "label": "Mesada & Cascada",
+      "pos": [
+        2.6,
+        1.15,
+        -5.65
+      ],
+      "room": "kitchen"
+    },
+    {
+      "id": "cabinets_kitchen",
+      "slot": "cabinets_kitchen",
+      "label": "Carpintería Cocina",
+      "pos": [
+        0.7,
+        1.65,
+        -7.55
+      ],
+      "room": "kitchen"
+    },
+    {
+      "id": "hardware_metal",
+      "slot": "hardware_metal",
+      "label": "Grifería & Herrajes",
+      "pos": [
+        2.1,
+        1.28,
+        -5.85
+      ],
+      "room": "kitchen"
+    },
+    {
+      "id": "island_stools",
+      "slot": "island_stools",
+      "label": "Banquetas Isla",
+      "pos": [
+        3.46,
+        0.96,
+        -5.02
+      ],
+      "room": "kitchen"
+    },
+    {
+      "id": "dining_set",
+      "slot": "dining_set",
+      "label": "Comedor",
+      "pos": [
+        7.8,
+        1.05,
+        -6.2
+      ],
+      "room": "dining"
+    },
+    {
+      "id": "pendants",
+      "slot": "pendants",
+      "label": "Luminarias Colgantes",
+      "pos": [
+        7.8,
+        2.05,
+        -6.2
+      ],
+      "room": "dining"
+    },
+    {
+      "id": "feature_slats",
+      "slot": "feature_slats",
+      "label": "Pared Varillada",
+      "pos": [
+        9.95,
+        1.75,
+        -6.4
+      ],
+      "room": "dining"
+    },
+    {
+      "id": "master_bed",
+      "slot": "master_bed",
+      "label": "Cama Master Suite",
+      "pos": [
+        -8.1,
+        1.08,
+        -1.4
+      ],
+      "room": "suite"
+    },
+    {
+      "id": "floor_bath",
+      "slot": "floor_bath",
+      "label": "Piedra Baño",
+      "pos": [
+        -7.4,
+        0.25,
+        -5.5
+      ],
+      "room": "bath"
+    },
+    {
+      "id": "counter_bath",
+      "slot": "counter_bath",
+      "label": "Vanitory & Mesada",
+      "pos": [
+        -9.15,
+        1.15,
+        -5.2
+      ],
+      "room": "bath"
+    },
+    {
+      "id": "bath_tub",
+      "slot": "bath_tub",
+      "label": "Bañera Exenta",
+      "pos": [
+        -6.15,
+        0.88,
+        -7.2
+      ],
+      "room": "bath"
+    },
+    {
+      "id": "office_desk",
+      "slot": "office_desk",
+      "label": "Escritorio & Silla",
+      "pos": [
+        12.9,
+        1.08,
+        -5.65
+      ],
+      "room": "office"
+    },
+    {
+      "id": "office_shelving",
+      "slot": "cabinets_kitchen",
+      "label": "Biblioteca & Carpintería",
+      "pos": [
+        14.48,
+        1.68,
+        -5.65
+      ],
+      "room": "office"
+    },
+    {
+      "id": "office_floor",
+      "slot": "floor_main",
+      "label": "Piso Estudio",
+      "pos": [
+        12.1,
+        0.25,
+        -4.1
+      ],
+      "room": "office"
+    }
+  ],
+  "atlas_groups": {
+    "social": [
+      "arch_floor_main",
+      "arch_walls_main",
+      "arch_feature_wall",
+      "arch_ceiling_main",
+      "arch_counter_island",
+      "arch_backsplash_kitchen",
+      "arch_cabinets_kitchen",
+      "arch_office_shelving",
+      "arch_fireplace_hearth",
+      "arch_rug_living",
+      "arch_rug_office"
+    ],
+    "private": [
+      "arch_floor_bath",
+      "arch_walls_bath",
+      "arch_counter_bath",
+      "arch_cabinets_bath",
+      "arch_wardrobe_suite"
+    ],
+    "exterior": [
+      "arch_deck_pool",
+      "arch_pergola",
+      "arch_pool_basin",
+      "arch_exterior_shell",
+      "arch_window_frames",
+      "arch_pedestal_base"
+    ]
+  },
+  "lighting_moods": {
+    "morning": {
+      "hdri": "kloofendal_43d_clear_puresky_1k.hdr",
+      "hdri_rot_deg": 40.0,
+      "sun_elevation_deg": 42.0,
+      "sun_azimuth_deg": 148.0,
+      "sun_energy": 4.2,
+      "sun_color": [
+        1.0,
+        0.96,
+        0.9
+      ],
+      "led_strength": 0.15,
+      "pool_light": 0.15,
+      "fire_strength": 0.0
+    },
+    "golden": {
+      "hdri": "qwantani_sunset_puresky_1k.hdr",
+      "hdri_rot_deg": 18.0,
+      "sun_elevation_deg": 14.0,
+      "sun_azimuth_deg": 218.0,
+      "sun_energy": 4.8,
+      "sun_color": [
+        1.0,
+        0.72,
+        0.44
+      ],
+      "led_strength": 1.8,
+      "pool_light": 1.2,
+      "fire_strength": 1.8
+    },
+    "night": {
+      "hdri": "qwantani_night_puresky_1k.hdr",
+      "hdri_rot_deg": 0.0,
+      "sun_elevation_deg": 34.0,
+      "sun_azimuth_deg": 195.0,
+      "sun_energy": 0.14,
+      "sun_color": [
+        0.48,
+        0.62,
+        0.96
+      ],
+      "led_strength": 4.2,
+      "pool_light": 3.4,
+      "fire_strength": 3.2
+    }
+  }
+}
